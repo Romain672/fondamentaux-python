@@ -140,14 +140,80 @@ I[/Afficher total/] --> J([Fin])
 | Etape q[5]=7 | [5, 0, 12, 3, 0, 7] | 4 | 27 |
 | Afficher somme / compteur | [5, 0, 12, 3, 0, 7] | 4 | 27 |
 
-# L'algorythme affiche à la 6.75.
+# L'algorythme affiche à la fin 6.75.
 # Cet algorythme calcule la moyenne des quantites non nulles.
 # Sans le q > 0, on ferait la moyenne de toutes les quantites, ce qui ferait baisser cette moyenne. Dans certains cas, on ne souhaite pas utiliser ces données, par exemple si un utilisateur n'a rien acheté.
 # Si toutes les quantités valaient 0, on aurait une division par zéro ce qui ferait planter le programme.
 
+### 7. Exercice de validation des acquis
+### Validation
+## Partie A - Vrai ou faux ? Justifiez en une ligne.
+# Un algorithme peut contenir une boucle qui ne s'arrête jamais.
+Vrai
+# Dans un logigramme, une décision se dessine avec un rectangle.
+Faux (losange)
+# total ← total + 1 augmente de 1 la valeur de total.
+Vrai
+# L'ordre des instructions n'a pas d'importance si toutes les instructions sont présentes.
+Faux
+
+## Partie B - Le magasin a-t-il atteint son objectif ?
+# Le Panier des Volcans fixe à chaque magasin un objectif hebdomadaire de chiffre d'affaires. On dispose de la liste des montants des ventes de la semaine d'un magasin et de son objectif.
+# Écrivez le pseudo-code qui affiche :
+#         le chiffre d'affaires de la semaine ;
+#         le nombre de ventes ;
+#         « Objectif atteint » si le chiffre d'affaires est supérieur ou égal à l'objectif, sinon « Objectif non atteint, il manque X € ».
+#     Dessinez son logigramme.
+#     Faites la trace avec montants = [45, 120, 30, 80] et objectif = 300. Quel message s'affiche ?
 
 
+DEBUT
+    lire montants
+    lire objectif
+    total_montants ← 0
+    total_ventes ← 0
+    POUR chaque element de montants FAIRE
+        SI element > 0 ALORS
+            total_montants = total_montants + element
+            total_ventes = total_ventes +1
+        FIN SI
+    FIN POUR
+    afficher "Chiffre d'affaire de la semaine : " + total_montants
+    afficher "Nombre de ventes de la semaine : " + total_ventes
+    SI total_montants >= objectif ALORS
+        afficher "Objectif atteint"
+    SINON
+        afficher "Object non atteint, il manque " + (objectif - total_montants) + " €"
+    FINSI
+FIN
+
+``` mermaid
+    flowchart TD
+        A([Début]) --> C[lire montants, objectif]
+        C --> D[set total_montants = 0, total_ventes = 0]
+        D --> E
+        E[Pour chaque elements de montants] --> F{element > 0}
+        F -- Oui --> G[total montants = total_montants +1 & total_ventes = total_ventes + 1]
+        F -- Non --> E
+        G --> E
+        E -- Fin pour --> I
+        I[afficher total_montants, total_ventes] --> J{total_montants >= objectif}
+        J -- Oui --> K[objectif atteint]
+        J -- Non --> L[objectif non atteint, il manque objectif - total_montants €]
+        K --> N([Fin])
+        L --> N([Fin])
+
+```
 
 
+## (26 minutes pour faire ça)
 
+### Partie C - Auto-évaluation
 
+| Je sais... | 0 à 3 |
+| ... | ... |
+| identifier entrées, traitement et sorties | 3 |
+| écrire un pseudo-code avec une condition | 3 |
+| écrire un pseudo-code avec une boucle | 3 |
+| dessiner un logigramme | 3 |
+| faire la trace d'un algorithme | 3 |
