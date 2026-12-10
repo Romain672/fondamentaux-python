@@ -10,6 +10,8 @@
 8/ Verser le thé dans une tasse ou théière
 9/ Eteindre la plaque de cuisson
 
+Le plan de ma binome était clair, même si on peut toujours développer certaines étapes comme la 1.
+
 ### 2.
 # Dans la majorité des cas, l'algorythme ne marcherait plus ou ne ferait plus sens.
 #Dans certains cas, le résultat final ne serait pas celui attendu.
@@ -82,7 +84,7 @@ FIN
 
 # 1. J'ai iniitialisé le maximum à 0. Si toutes les valeurs négatives étaient négatives, il renverrait 0.
 # On pourrait à la place l'initialiser par une valeur de montant au hasard, la première
-# 2. Pour le premier algorythme, on a utilisé séquence et variable, et pour les deux autres on a utilisé séquence, variable, et condition.
+# 2. Pour le premier algorythme, on a utilisé séquence et variable, et pour les deux autres on a utilisé séquence, variable, condition, et répétition.
 
 
 
@@ -211,7 +213,7 @@ FIN
 ### Partie C - Auto-évaluation
 
 | Je sais... | 0 à 3 |
-| ... | ... |
+| --- | --- |
 | identifier entrées, traitement et sorties | 3 |
 | écrire un pseudo-code avec une condition | 3 |
 | écrire un pseudo-code avec une boucle | 3 |
