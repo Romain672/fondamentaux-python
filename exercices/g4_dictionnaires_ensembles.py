@@ -187,13 +187,8 @@ print("Stock final :", stock_riom)
 print("Produit le plus stocké :", max(stock_riom, key=stock_riom.get))
 
 ## 1. À l'étape 3, vous avez écrit presque la même ligne deux fois. Combien de lignes faudrait-il pour 200 produits ? (Gardez cette frustration en tête : elle sera résolue dans le guide 6.)
+### Il faudrait alors 200 lignes. Je suis frustré.
 ## 2. Quelle structure de données avez-vous utilisée pour chaque étape, et pourquoi était-ce la bonne ?
-
-
-
-
-
-
-
+### J'ai converti en set pour supprimer les doublons automatiquement. Le set semble avoir pas mal de fonction pour comparer aux autres données. Les listes permettent d'ajouter des données au fur et à mesure et de compter plus tard le nombre de données de chaque sorte.
 
 
