@@ -172,12 +172,12 @@ analyse.append(35.5)
 analyse.pop(analyse.index(min(analyse)))
 print(f"La moyenne des valeurs restantes est de : {(sum(analyse) / len(analyse)):.2f}")
 ## 6. Affichez les trois meilleurs chiffres d'affaires de analyse, triés du plus grand au plus petit.
+### Cette méthode rend analyse inutilisable, mais je ne savais pas comment faire
 max1 = max(analyse)
 analyse.remove(max1)
 max2 = max(analyse)
 analyse.remove(max2)
 max3 = max(analyse)
-
 print("Les 3 meilleurs chiffres d'affaires sont :", max1, max2, max3)
 ## 7. Affichez en une ligne la liste des jours séparés par des tirets, avec join().
 print("Voici la liste des jours : ", "-".join(jours))
@@ -187,7 +187,3 @@ print("Voici la liste des jours : ", "-".join(jours))
 ## 2. À l'étape 5, supprimer la plus petite valeur avant de calculer une moyenne : dans quel cas réel est-ce justifié ? Dans quel cas est-ce une manipulation trompeuse ?
 ### Enlever la plus petite valeur permet d'enlever une valeur extrême, mais si c'était le but, il aurait mieux value enlever la valeur la plus haute également. Si le magasin n'est ouvert que le dimanche matin, alors enlever la plus petite valeur sera probablement celle de dimanche et donc gardera la moyenne du magasin sur une journée complète. Et si il y a une énorme vente le dimanche, un autre jour pourra être enlevé exceptionnellement, et on gardera la valeur extrême.
 ### Par contre, si cette moyenne est utilisé à des fins publicitaires, elle ne sera pas justifié.
-
-
-
-
