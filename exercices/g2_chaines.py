@@ -1,4 +1,5 @@
 # Application 2.1
+print("APPLICATION 2.1 :")
 produit = "Fromage de chèvre"
 ## Affichez le premier caractère.
 print(produit[0])
@@ -13,6 +14,7 @@ print(produit[8])
 
 
 # Application 2.2
+print("APPLICATION 2.2 :")
 cle_vente_example = "CLE-2026-02-04-V021"
 ## Extrayez le code magasin (CLE).
 print (cle_vente_example[0:3])
@@ -32,6 +34,7 @@ print (cle_vente_example[9:11])
 
 
 # Application 2.3
+print("APPLICATION 2.3 :")
 libelle = "Jus de pomme bio 1L"
 ## Affichez la longueur du libellé.
 print ("La longueur du libellé est", len(libelle))
@@ -48,7 +51,9 @@ print ("Est ce que libellé commence par '1L'?", libelle.startswith("1L"))
 
 
 # Application 2.4
-m1 = "ISSOIRE"; m2 = " issoire"
+print("APPLICATION 2.4 :")
+m1 = "ISSOIRE"
+m2 = " issoire"
 m3 = "Issoire  "
 print("m1 == m2 est", m1 == m2)
 ### m1 == m2 vaut False
@@ -66,6 +71,7 @@ print("' issoire'.capitalize().strip() vaut ", " issoire".capitalize().strip())
 
 
 # Application 2.5
+print("APPLICATION 2.5 :")
 prix_brut = "9,90"
 ### float(prix_brut)
 print("prix_brut.replace(',', '.') vaut", prix_brut.replace(",", "."))
@@ -82,6 +88,7 @@ print("3 pots de miel avec l'arrondi valent", round(float(prix_brut.replace(",",
 
 
 # Application 2.6
+print("APPLICATION 2.6 :")
 date_vente = "2026-02-04"
 ## Avec date_vente = "2026-02-04", utilisez split("-") pour obtenir l'année, le mois et le jour.
 morceaux = date_vente.split("-")
@@ -98,7 +105,7 @@ print("date 2026-02-04 au format français :", f"{jour}/{mois}/{annee}")
 
 
 # Activité de fin
-print("Activité de fin :")
+print("ACTIVITE DE FIN :")
 ligne = "V047;  riom ;  JUS DE POMME ;8;3,50"
 
 ## Découpez la ligne (attention : le séparateur est le point-virgule).
