@@ -86,7 +86,7 @@ prix_unitaire = 5.80
 categorie = "Crèmerie"
 
 ### 1. La vente est-elle une « grosse vente » (montant supérieur à 40 €) et de catégorie Crèmerie ?
-print("La vente est-elle une 'grosse vente'?", quantite * prix_unitaire > 40)
+print("La vente est-elle une 'grosse vente'?", quantite * prix_unitaire > 40 and categorie == "Crèmerie")
 ### 2. La quantité est-elle anormale (inférieure ou égale à 0 ou supérieure à 100) ?
 print("La quantité est-elle anormale?", quantite <0 or quantite > 100)
 ### 3. La vente n'est-elle pas de catégorie Boissons ?
