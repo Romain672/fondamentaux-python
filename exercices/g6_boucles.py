@@ -304,9 +304,16 @@ print("Classement des meilleurs magasins par ca :", classement)
 
 
 
-
-
-
 ## 1. Quels motifs (accumuler, compter, filtrer, regrouper) avez-vous utilisés à chaque étape ?
+### 1. Aucune
+### 2. Compter
+### 3. Regrouper
+### 4. Filtrer
+### 5. Filtrer
+### 6. Filtrer
+
 ## 2. Votre programme fonctionnerait-il sans modification avec 10 000 ventes ? Qu'est-ce qui le rend « général » (guide 0) ?
+### En faisant un bon nettoyage oui. Je n'ai jamais utilisé de chiffre brut, et je suis resté le plus global possible.
+
 ## 3. Quelle partie de votre code avez-vous écrite plusieurs fois avec de petites variations ? Notez-la : le guide 7 vous apprendra à l'écrire une seule fois.
+### J'ai tendance à beaucoup afficher ce que je fais, surtout quand je bloque. Je vais alors afficher les changements un par un, et j'arrive en général au bon résultat avec de la réflexion.
