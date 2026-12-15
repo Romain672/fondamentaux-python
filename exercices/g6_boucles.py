@@ -274,6 +274,16 @@ for v in ventes:
         ca_per_magasin[v["magasin"]] += v["montant"]
 print("CA par magasin :", ca_per_magasin)
 
+ca_per_jour = {}
+for v in ventes:
+    if v["jour"] not in ca_per_jour:
+        ca_per_jour[v["jour"]] = v["montant"]
+    else:
+        ca_per_jour[v["jour"]] += v["montant"]
+    ca_per_jour[v["jour"]] = round(ca_per_jour[v["jour"]], 2)
+print("CA par jour :", ca_per_jour)
+
+
 ## 4. Construisez l'ensemble des produits vendus à Clermont et celui des produits vendus à Issoire, puis affichez les produits vendus dans les deux.
 produits_vendus_clermont = []
 produits_vendus_issoire = []
@@ -298,7 +308,8 @@ print("L'identifiant du plus gros montant est :", max_id)
 ## 6. Affichez un classement des magasins par chiffre d'affaires avec enumerate(). Pour trier les couples (magasin, CA) par CA décroissant, utilisez cette recette :
 dict_magasins_ca = {}
 for r, m in enumerate(ventes, rang):
-    dict_magasins_ca[m["magasin"]] = m["montant"]
+    dict_magasins_ca[m["magasin"]] = dict_magasins_ca.get(m["magasin"], 0) + m.get("montant", 0)
+print(dict_magasins_ca)
 classement = sorted(dict_magasins_ca.items(), key=lambda couple: couple[1], reverse=True)
 print("Classement des meilleurs magasins par ca :", classement)
 
