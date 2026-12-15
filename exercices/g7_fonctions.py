@@ -218,7 +218,7 @@ def statut_objectif(ca, objectif):
 def afficher_rapport(ventes, objectifs):
     total = ca_total(ventes)
     print("Le ca total est de", total)
-    liste_ca_per_magasin = ca_par(ventes, "jour")
+    liste_ca_per_magasin = ca_par(ventes, "magasin")
     for m in liste_ca_per_magasin:
         statut = statut_objectif(liste_ca_per_magasin[m], objectifs[m])
         print(f"{m} : ca : {liste_ca_per_magasin[m]} : {statut}")
@@ -241,7 +241,7 @@ def main ():
     ]
     ajouter_montants(ventes)
 
-    objectifs = {"lundi": 120, "mardi": 28, "mercredi": 80}
+    objectifs = {"Clermont": 120, "Riom": 28, "Issoire": 80}
     print("Top 3 des produits :", top (ventes, 3, "produit", "montant"))
     print("Top 2 des jours en fonction des quantités :", top (ventes, 2, "jour", "quantite"))
 
@@ -259,7 +259,10 @@ main()
 ### calculer_montant       top   ca_total    ca_par
 
 ## 2. Si demain la direction veut le chiffre d'affaires par catégorie, combien de lignes devez-vous ajouter ?
-### 
+### On doit modifier ces deux là:
+### liste_ca_per_magasin = ca_par(ventes, "magasin")
+### objectifs = {"Clermont": 120, "Riom": 28, "Issoire": 80}
 
 ## 3. Quelle fonction de votre boîte à outils vous semble la plus utile pour un futur projet ? Pourquoi ?
+### Le top est un très bon mix entre complexité et utilité. D'autres seraient utiles plus souvent, mais feraient gagner moins de temps si 
 
