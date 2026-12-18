@@ -106,10 +106,10 @@ def compter_par(ventes, cle):
 
     for v in ventes:
         current_cle = v.get(cle)
-        if v.get(cle) not in resultat:
-            resultat[current_cle] = v.get("montant")
+        if current_cle not in resultat:
+            resultat[current_cle] = 1
         else:
-            resultat[current_cle] = resultat.get(current_cle) + v.get("montant")
+            resultat[current_cle] += 1
     return resultat
 mes_ventes_test = [
     {"magasin": "Clermont", "categorie": "Épicerie", "montant": 29.7},

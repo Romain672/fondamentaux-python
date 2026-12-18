@@ -1,4 +1,4 @@
-Synthèse du catalogue au 16/12/2026
+Synthèse du catalogue au 17/12/2026
 ====================
 Nombre de produits :10
 Prix moyen : 3.88
@@ -6,4 +6,4 @@ Prix médian : 3.35
 Produit : Miel de montagne | Max : 9.9
 Produit : Eau gazeuse | Min : 0.9
 Nombre de produits par catégorie : {'Fruits et légumes': 2, 'Épicerie': 4, 'Crèmerie': 2, 'Boissons': 2}
-Liste produits d'origine Auvergne : {'Pommes', 'Miel de montagne', 'Lentilles vertes', 'Eau gazeuse', 'Fromage de chèvre', 'Jus de pomme', 'Carottes'}
+Liste produits d'origine Auvergne : {'Miel de montagne', 'Pommes', 'Jus de pomme', 'Eau gazeuse', 'Lentilles vertes', 'Carottes', 'Fromage de chèvre'}
